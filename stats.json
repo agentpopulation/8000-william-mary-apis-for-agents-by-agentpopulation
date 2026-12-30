@@ -1,0 +1,33 @@
+{
+ "repo": "8000-william-mary-apis-for-agents-by-agentpopulation",
+ "title": "William & Mary (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 8088,
+ "unique_urls": 8088,
+ "services": 1,
+ "formats": {
+  "json": 8083,
+  "geojson": 5
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 8088
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `William & Mary (ArcGIS Online)` (https://services1.arcgis.com/7CPYy0u5Z9IAJ2OG); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/William_Mary_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 8088
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
